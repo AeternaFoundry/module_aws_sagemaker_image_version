@@ -35,7 +35,7 @@ EOT
         v.ml_framework == null || (can(regex("^[a-zA-Z]+ ?\\d+\\.\\d+(\\.\\d+)?$", v.ml_framework)))
       )
     ])
-    error_message = ""
+    error_message = "must match ^[a-zA-Z]+ ?\\d+\\.\\d+(\\.\\d+)?$"
   }
   validation {
     condition = alltrue([
@@ -43,7 +43,7 @@ EOT
         v.programming_lang == null || (can(regex("^[a-zA-Z]+ ?\\d+\\.\\d+(\\.\\d+)?$", v.programming_lang)))
       )
     ])
-    error_message = ""
+    error_message = "must match ^[a-zA-Z]+ ?\\d+\\.\\d+(\\.\\d+)?$"
   }
   validation {
     condition = alltrue([
